@@ -73,3 +73,24 @@ footer p, footer li { font-size: 0.9rem; color: #cbd5e1; list-style: none; margi
 .cookie-settings-btn { background: transparent; color: #aaa; border: 1px solid #555; padding: 0.45rem 0.9rem; border-radius: 50px; cursor: pointer; font-size: 0.8rem; }
 .cookie-modal { display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #fff; border: 4px solid var(--dark); border-radius: 16px; padding: 2rem; width: 90%; max-width: 420px; z-index: 600; box-shadow: 0 25px 60px rgba(0,0,0,0.6); }
 .cookie-opt { display: block; background: #f8fafc; padding: 0.7rem; margin-bottom: 0.6rem; border-radius: 8px; border: 1px solid #e2e8f0; font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+
+
+/* Stabilisierung: erzwingt das vorgesehene helle Layout auch bei Dark-Mode-Browsern */
+:root { color-scheme: light; }
+html, body { background: var(--light) !important; color: var(--dark) !important; }
+body { min-width: 320px; }
+header { background: #fff !important; }
+.hero { background: linear-gradient(135deg, var(--dark), #2c424d) !important; }
+.section { background: transparent; }
+@media (max-width: 760px) {
+  header { align-items: flex-start; flex-direction: column; gap: .75rem; top: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: .45rem .8rem; }
+  nav a { margin-left: 0; }
+  .hero { padding: 3rem 1.25rem; min-height: 360px; }
+  .hero h1 { font-size: clamp(2rem, 9vw, 2.5rem); }
+  .section { padding: 2.5rem 1.25rem; }
+  .interactive-panel { padding: 1.1rem; }
+  .chat-widget { width: min(300px, calc(100vw - 24px)); right: 12px; }
+  .cookie-banner { padding: .8rem 1rem; }
+  .cookie-btns { flex-wrap: wrap; }
+}

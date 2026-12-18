@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚠️ ZAHNKULTUR by Adam Kraus – Offizielle Abzock-Praxis Münchingen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onscroll="scrollSteuer()">
+
+    <div class="scam-ticker">
+        🚨 LIVE-GEBÜHRENZÄHLER: Sie schulden Dr. Adam Kraus aktuell <strong id="live-debt">49,90 €</strong> (für das Anschauen dieser Webseite) 🚨
+    </div>
+
+    <div class="scam-popup" id="scam-popup">
+        <button class="fake-close" id="fake-x" onmouseover="xFluechtet(this)" onclick="xGeklickt()">✖</button>
+        <h3>🎉 GLÜCKWUNSCH BESUCHER #999.999! 🎉</h3>
+        <p>Sie haben eine <strong>GRATIS Wurzelbehandlung ohne Betäubung</strong> in Münchingen gewonnen!</p>
+        <p style="font-size: 0.8rem; margin: 10px 0;">(Gültig nur, wenn Sie sofort Ihre Kreditkartennummer rufen)</p>
+        <button class="btn pulse" onclick="scamAnnehmen()">🎁 GEWINN JETZT EINLÖSEN!</button>
+    </div>
+
+    <header>
+        <div class="logo">ZAHNKULTUR <span>by Adam Kraus</span></div>
+        <nav>
+            <a href="#scanner">Gratis-Scan</a>
+            <a href="#leistungen">Foltermethoden</a>
+            <a href="#rechner">Abzock-Rechner</a>
+            <a href="#bewertungen">Gekaufte Bewertungen</a>
+            <a onclick="toggleDrill()" style="color: var(--accent);">🔊 Bohrer testen</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="scam-badge">🏆 AUSGEZEICHNET ALS „TEUERSTE PRAXIS IN KORNTAL-MÜNCHINGEN“</div>
+        <h1>Gestern schon von vorgestern!</h1>
+        <p>Mit rustikaler Baumarkt-Technologie zu einer unvergesslichen Behandlung – ganz ohne Betäubung, dafür mit extra viel Bohrer-Geräuschen und versteckten Kosten!</p>
+        <button class="btn" id="runaway-btn" onmouseover="fluechteButton()" onclick="gefangen()">📅 Jetzt verbindlich Termin buchen</button>
+        <small id="runaway-hint" style="margin-top: 15px; color: #94a3b8;">(Tipp: Versuchen Sie ruhig, den Button zu klicken...)</small>
+    </section>
+
+    <section class="section" id="scanner">
+        <div class="interactive-panel" style="border-color: var(--accent); box-shadow: 8px 8px 0 var(--accent); text-align: center;">
+            <h2>📡 KI-Online-Gebiss-Scanner (100% Seriös)</h2>
+            <p>Halten Sie Ihr Gesicht nah an den Bildschirm und klicken Sie auf Start. Unser Algorithmus prüft Ihre Zähne durch das Glas!</p>
+            <br>
+            <button class="btn" style="background: var(--accent);" onclick="starteScan()">🔍 Gebiss jetzt kostenpflichtig scannen</button>
+            <div id="scan-result" style="margin-top: 1.5rem; font-weight: bold; font-size: 1.1rem;"></div>
+        </div>
+    </section>
+
+    <section class="section" id="leistungen">
+        <h2 class="section-title">Unsere Spezial-Leistungen</h2>
+        <p class="section-subtitle">Wir arbeiten so analog wie möglich – weil Strom in Korntal-Münchingen teuer ist.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>🔦 Taschenlampen-Diagnose</h3>
+                <p>Vergessen Sie teure 3D-Scans! Wir leuchten Ihnen mit einer leeren IKEA-Taschenlampe in den Mund und raten, welcher Zahn wehtut.</p>
+            </div>
+            <div class="card">
+                <h3>🔨 Krone in 47 Sitzungen</h3>
+                <p>Warum alles an einem Tag erledigen, wenn Sie auch jeden Dienstag für 3 Jahre vorbeikommen können? Unser Wartezimmer hat WLAN (ohne Internet).</p>
+            </div>
+            <div class="card">
+                <h3>💎 Dental Bleaching (Tipp-Ex®)</h3>
+                <p>Höher. Schneller. Weißer. Wir überpinseln Ihre Zähne einfach mit handelsüblichem Korrekturroller. Hält bis zum nächsten Kaffee!</p>
+            </div>
+            <div class="card">
+                <h3>😬 Angstpatienten-Spezial</h3>
+                <p>Sie haben noch keine Angst vorm Zahnarzt? Kein Problem, nach 5 Minuten bei uns schon! Wir laufen mit laufendem Bohrer durchs Wartezimmer.</p>
+            </div>
+            <div class="card">
+                <h3>🦷 Kaugummi-Zahnersatz</h3>
+                <p>Hochwertige Keramik war aus. Wir modellieren Ihnen einen neuen Backenzahn individuell aus Hubba Bubba (Erdbeere).</p>
+            </div>
+            <div class="card" onmouseover="karteVerstecken(this)">
+                <h3>💸 Kassenpatienten-Service</h3>
+                <p>Fahren Sie mit der Maus über diese Karte, um unsere kostenlosen Kassenleistungen zu sehen!</p>
+            </div>
+        </div>
+
+        <div class="interactive-panel" id="rechner">
+            <h3>🧾 Interaktiver Privat-Rechnungs-Generator</h3>
+            <p>Wählen Sie aus, was gemacht werden soll – unser System berechnet sofort den fairen Freundschaftspreis:</p>
+            <div class="calc-buttons">
+                <button class="calc-btn" onclick="addPosten('Nur mal kurz reingucken', 189.00)">👀 Nur mal kurz reingucken</button>
+                <button class="calc-btn" onclick="addPosten('Freundlich Hallo sagen', 95.50)">👋 Hallo sagen</button>
+                <button class="calc-btn" onclick="addPosten('Einmal ausspucken (inkl. Wasser)', 212.00)">💦 Einmal ausspucken</button>
+                <button class="calc-btn" onclick="addPosten('Gesunden Zahn ziehen (aus Versehen)', 1499.99)">🔧 Zahn ziehen</button>
+                <button class="calc-btn" style="background: #ffeaa7;" onclick="resetRechnung()">🗑️ Rechnung schreddern</button>
+            </div>
+            <div class="receipt">
+                <strong>OFFIZIELLER KOSTENVORANSCHLAG (NICHT VERHANDELBAR):</strong><br>
+                --------------------------------------------------<br>
+                <div id="receipt-items">
+                    + Atemluft-Pauschale Wartezimmer: 49,90 €<br>
+                    + Abnutzung der Stuhl-Polsterung: 79,00 €<br>
+                </div>
+                --------------------------------------------------<br>
+                <strong id="receipt-total" style="font-size: 1.1rem; color: #d63031;">GESAMTSUMME: 128,90 € (zzgl. Trinkgeld)</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="bewertungen">
+        <h2 class="section-title">Bestnote 1,0* – Auszüge auf Jameda</h2>
+        <p class="section-subtitle">*Auf einer Skala von 1 bis 10. Garantiert nicht von Adam Kraus selbst geschrieben.</p>
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <button class="btn" onclick="neueBewertung()">✨ Neue "echte" Bewertung kaufen (5,00 €)</button>
+        </div>
+        <div class="grid" id="reviews-grid">
+            <div class="card">
+                <span class="badge-fake">✔️ 100% ECHT (SCHWÖRE!)</span>
+                <div class="stars">★★★★★</div>
+                <p>„Bester Zahnarzt im Universum! Extrem gutaussehend und super bescheiden. PS: Adam, bitte überweis mir jetzt die versprochenen 10 Euro per PayPal.“</p>
+                <small><strong>– A. K. aus Münchingen (nicht verwandt)</strong></small>
+            </div>
+            <div class="card">
+                <span class="badge-fake">✔️ VERIFIZIERTER BOT</span>
+                <div class="stars">★★★★★</div>
+                <p>„Ich kam wegen einer Zahnreinigung und ging mit einem neuen Auspuff für meinen Opel Corsa. Keine Ahnung was passiert ist, aber der Kaffee war lauwarm.“</p>
+                <small><strong>– Familie Müller (jetzt komplett zahnlos)</strong></small>
+            </div>
+            <div class="card">
+                <span class="badge-fake">✔️ FAMILIENMITGLIED</span>
+                <div class="stars">★★★★★</div>
+                <p>„Adam arbeitet mit extrem ruhigen Händen, weil er während der Wurzelbehandlung eingeschlafen ist. Keine Wartezeit, da alle anderen Patienten schreiend geflohen sind.“</p>
+                <small><strong>– Mama Kraus</strong></small>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt">
+        <div>
+            <h4>Sprechzeiten</h4>
+            <ul>
+                <li><strong>Montag:</strong> 11:58 – 12:00 Uhr</li>
+                <li><strong>Dienstag:</strong> Geschlossen (Golfplatz)</li>
+                <li><strong>Mittwoch:</strong> Nur bei Vollmond</li>
+                <li><strong>Donnerstag:</strong> 03:00 – 03:15 Uhr</li>
+                <li><strong>Freitag:</strong> Brückentag</li>
+            </ul>
+        </div>
+        <div>
+            <h4>Kontakt & Notdienst</h4>
+            <p>Praxis Dr. K by Adam Kraus</p>
+            <p>Eisenbahnstraße 15, 70825 Korntal-Münchingen</p>
+            <p>Tel: 0190 - 666 666 (4,99 €/Min.)</p>
+            <p>Email: hilfe@wo-ist-mein-zahn.de</p>
+        </div>
+        <div>
+            <h4>Zertifizierungen</h4>
+            <p>✔️ ISO-9001 für kreatives Abrechnen</p>
+            <p>✔️ TÜV-geprüfte Rohrzangen</p>
+            <p>✔️ Hygienepreis 1998 (Teilnehmerurkunde)</p>
+        </div>
+    </footer>
+
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-header" onclick="toggleChat()">💬 Praxis-Chat (Adam ist genervt) <span>▲</span></div>
+        <div class="chat-body" id="chat-body">
+            <div class="chat-messages" id="chat-messages">
+                <div class="bot-msg">Was wollen Sie? Schreiben Sie schnell, meine Kaffeepause fängt gleich an. (Jede Nachricht kostet 15 €)</div>
+            </div>
+            <div class="chat-input-row">
+                <input type="text" id="chat-input" placeholder="Schmerzen schildern..." onkeypress="if(event.key==='Enter') sendeChat()">
+                <button onclick="sendeChat()">Senden</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cookie-modal" id="cookie-modal">
+        <h3>⚙️ DSGVO-Alptraum-Einstellungen</h3>
+        <p style="font-size: 0.85rem; margin: 0.8rem 0;">Versuchen Sie ruhig, die Häkchen zu entfernen:</p>
+        <label class="cookie-opt">
+            <input type="checkbox" checked onchange="reCheck(this)"> Goldzahn-GPS-Ortung (24/7)
+        </label>
+        <label class="cookie-opt">
+            <input type="checkbox" checked onchange="reCheck(this)"> Automatischer Bankeinzug bei Dr. Kraus
+        </label>
+        <label class="cookie-opt">
+            <input type="checkbox" checked onchange="reCheck(this)"> Karies-Telemetrie an Werbepartner verkaufen
+        </label>
+        <label class="cookie-opt">
+            <input type="checkbox" checked onchange="reCheck(this)"> Webcam-Überwachung beim Zähneputzen
+        </label>
+        <br>
+        <button class="btn" style="width: 100%;" onclick="cookieAkzeptiert()">Auswahl speichern & Seele abtreten</button>
+    </div>
+
+    <div class="cookie-banner" id="cookie">
+        <div>🍪 <strong>Karies-Optimierung:</strong> Mit dem Weiterlesen stimmen Sie dem Verkauf Ihrer Goldzähne zu!</div>
+        <div class="cookie-btns" id="cookie-btn-group">
+            <button class="cookie-settings-btn" onclick="oeffneCookieSettings()">Einstellungen</button>
+            <button id="vanish-cookie-btn" onmouseover="cookieTrick(this)" onclick="cookieTrick(this)">Alle ablehnen</button>
+            <button class="btn" id="accept-cookie-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;" onclick="cookieAkzeptiert()">Alle akzeptieren!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
